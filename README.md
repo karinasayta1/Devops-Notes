@@ -7,7 +7,7 @@ I will keep adding things as I explore more.
 ## Contents
 * Linux
 * Shell Scripting
-* Networking
+* Networking Concepsts
 * Git & GitHub
 * Docker
 
